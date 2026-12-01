@@ -103,10 +103,10 @@ export default function RootLayout({
       className={`${fraunces.variable} ${sourceSans.variable} ${jetbrainsMono.variable}`}
     >
       <body className="bg-ink text-paper font-sans antialiased pt-9">
-        <div className="bf-bar" role="region" aria-label="SEU LIVRO PUBLICADO E À VENDA TODOS OS DIAS">
+        <div className="bf-bar" role="region" aria-label="SEU LIVRO PUBLICADO E VENDENDO NA AMAZON TODOS OS DIAS">
           <div className="bf-track" aria-hidden="true">
             {Array.from({ length: 16 }).map((_, i) => (
-              <span key={i} className="bf-item"><i>✦</i>SEU LIVRO PUBLICADO E À VENDA TODOS OS DIAS</span>
+              <span key={i} className="bf-item"><i>✦</i><span>SEU LIVRO PUBLICADO E VENDENDO NA <b>AMAZON</b> TODOS OS DIAS</span></span>
             ))}
           </div>
         </div>

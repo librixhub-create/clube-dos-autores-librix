@@ -56,3 +56,4 @@ html { scroll-padding-top: 36px; }
 .bf-item i { font-style: normal; color: #C9A84C; }
 @keyframes bfScroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .bf-track { animation: none; } }
+.bf-item b { font-weight: 800; color: #FF9900; }
