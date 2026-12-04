@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  // Página estática de captação (briefing) em /briefing
+  async rewrites() {
+    return [{ source: '/briefing', destination: '/briefing/index.html' }]
+  },
   compress: true,
   images: {
     formats: ['image/avif', 'image/webp'],

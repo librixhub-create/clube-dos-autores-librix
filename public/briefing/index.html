@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIBRIX ACADEMY — Conte a sua ideia e publique o seu livro</title>
+<meta name="description" content="Conte a ideia do seu livro, monte o briefing em 2 minutos e fale direto no WhatsApp com a LIBRIX ACADEMY.">
+<link rel="canonical" href="https://www.librixacademy.com/briefing">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111111;--panel:#191919;--line:rgba(224,214,196,.16);--text:#ffffff;--muted:#b8ae9e;--violet:#9c7a4a;--deep:#7a5c38;--lilac:#e0d6c4}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;letter-spacing:.02em}
+.brand{font-family:Fraunces,Georgia,serif;color:var(--lilac);font-size:1.25rem;align-items:baseline;gap:8px}
+.brand span{font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:.72rem;letter-spacing:.18em;color:rgba(255,255,255,.55)}
+header{padding:28px 0;text-align:center}
+
+.hero{position:relative;text-align:center;padding-bottom:96px}
+.hero:before{content:"";position:absolute;left:50%;top:-220px;width:1100px;height:800px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(156,122,74,.28),transparent);pointer-events:none}
+.hero .wrap{position:relative}
+h1,h2,.q{font-family:Fraunces,Georgia,serif}
+h1{font-size:clamp(2.1rem,5.6vw,3.9rem);line-height:1.12;font-weight:600;letter-spacing:-.025em;margin-top:44px}
+em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;background:linear-gradient(100deg,#c8bca8,#f5f2ec);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.sub{color:var(--muted);max-width:540px;margin:20px auto 40px;font-weight:300;font-size:1.05rem}
+.idea{max-width:640px;margin:0 auto;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:24px;padding:24px;text-align:left;backdrop-filter:blur(8px)}
+.idea label{display:block;font-weight:500;font-size:.92rem;margin-bottom:10px}
+textarea,.field{width:100%;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px;padding:15px 16px;transition:border-color .2s}
+textarea{resize:vertical;min-height:112px}
+textarea:focus,.field:focus{outline:none;border-color:var(--violet)}
+::placeholder{color:#7a7268}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:16px 34px;font-weight:600;font-size:.95rem;background:var(--lilac);color:#111;text-decoration:none;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.idea .btn{width:100%;margin-top:14px}
+.note{text-align:center;font-size:.76rem;color:var(--muted);margin-top:12px}
+.proof{margin-top:22px;font-size:.86rem;color:var(--muted)}
+.proof b{color:var(--text)}
+
+section.block{padding:84px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:600;letter-spacing:-.02em;text-align:center;line-height:1.25}
+.marquee{margin-top:44px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;width:max-content;animation:run 60s linear infinite}
+.track img{width:140px;height:210px;object-fit:cover;border-radius:6px;margin-right:18px}
+@keyframes run{to{transform:translateX(-50%)}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.step{border:1px solid var(--line);border-radius:20px;padding:28px;background:rgba(255,255,255,.025)}
+.step i{font-family:Fraunces,serif;font-size:2rem;color:var(--lilac)}
+.step h3{font-size:1.02rem;font-weight:600;margin:10px 0 6px}
+.step p{font-size:.88rem;color:var(--muted);font-weight:300}
+.final{text-align:center}
+.final .btn{margin-top:30px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;font-size:.8rem;color:var(--muted)}
+
+/* ───── briefing ───── */
+.brief{position:fixed;inset:0;z-index:50;background:radial-gradient(80% 60% at 50% 0%,#2a2218,var(--bg) 70%);display:none;flex-direction:column}
+.brief.open{display:flex}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px}
+.count{font-size:.8rem;color:var(--muted);margin-left:auto}
+.close{background:none;border:1px solid var(--line);border-radius:999px;width:38px;height:38px;flex:none}
+.bar{height:3px;background:var(--line)}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--violet),var(--lilac));transition:width .45s ease}
+.stage{flex:1;overflow-y:auto;display:flex;padding:32px 20px}
+.screen{width:100%;max-width:680px;margin:auto;animation:in .4s ease both}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lilac);font-weight:500}
+.q{font-size:clamp(1.4rem,3.6vw,2.1rem);font-weight:600;line-height:1.28;margin:10px 0 8px;letter-spacing:-.015em}
+.hint{color:var(--muted);font-weight:300;font-size:.92rem;margin-bottom:26px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{text-align:left;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;gap:12px;align-items:center;font-size:.92rem;transition:border-color .2s,background .2s}
+.opt:hover{border-color:rgba(224,214,196,.6)}
+.opt[aria-pressed=true]{border-color:var(--lilac);background:rgba(156,122,74,.28)}
+.opt .mk{width:20px;height:20px;flex:none;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;font-size:.7rem}
+.multi .opt .mk{border-radius:6px}
+.opt[aria-pressed=true] .mk{background:var(--lilac);border-color:var(--lilac);color:#111}
+.opt[aria-pressed=true] .mk:after{content:"✓";font-weight:700}
+.stack{display:grid;gap:12px}
+.consent{display:flex;gap:10px;font-size:.8rem;color:var(--muted);align-items:flex-start;margin-top:4px}
+.consent input{margin-top:4px;accent-color:var(--violet)}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:30px;gap:12px}
+.back{background:none;border:0;color:var(--muted);padding:10px 0}
+.err{color:#ff9db0;font-size:.84rem;min-height:1.4em;margin-top:12px}
+.sheet{border:1px solid var(--line);border-radius:20px;background:var(--panel);overflow:hidden;text-align:left}
+.row{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:13px 22px;border-bottom:1px solid var(--line);font-size:.86rem}
+.row:last-child{border:0}
+.row span{color:var(--muted)}
+.row div{white-space:pre-wrap;overflow-wrap:anywhere}
+.center{text-align:center}
+.pulse{width:74px;height:74px;margin:0 auto 26px;border-radius:50%;background:linear-gradient(135deg,var(--deep),var(--lilac));animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(224,214,196,.55)}70%{box-shadow:0 0 0 24px rgba(224,214,196,0)}100%{box-shadow:0 0 0 0 rgba(224,214,196,0)}}
+.btn.wa{background:#1f9d4c;color:#fff}
+
+@media (max-width:700px){
+  .steps,.opts{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:2px}
+  section.block{padding:60px 0}
+}
+@media (prefers-reduced-motion:reduce){.track,.pulse,.screen{animation:none}}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','854543982936212');
+fbq('track','PageView');
+</script>
+</head>
+<body>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <header><span class="brand">LIBRIX <span>ACADEMY</span></span></header>
+      <h1>Da sua ideia ao livro<br><em>publicado no mundo.</em></h1>
+      <p class="sub">Conte-nos o que quer escrever. Em poucos minutos montamos o briefing do seu projeto e ligamos você direto a um especialista.</p>
+      <form class="idea" id="start">
+        <label for="idea0">Qual é a ideia do seu livro?</label>
+        <textarea id="idea0" maxlength="600" placeholder="Ex.: quero contar a minha história de superação e ajudar quem passa pelo mesmo..."></textarea>
+        <button class="btn" type="submit">Começar o meu briefing →</button>
+        <p class="note">Leva cerca de 2 minutos · Sem compromisso</p>
+      </form>
+      <p class="proof"><b>Mais de 127 livros publicados</b> com a Librix</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="wrap"><h2>Livros que já ganharam <em>vida</em></h2></div>
+    <div class="marquee"><div class="track" id="covers"></div></div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Como funciona a <em>conexão</em></h2>
+      <div class="steps">
+        <div class="step"><i>1</i><h3>Você conta a ideia</h3><p>Um briefing guiado, uma pergunta de cada vez, sobre o livro e os seus objetivos.</p></div>
+        <div class="step"><i>2</i><h3>Montamos o seu perfil</h3><p>Você revê o resumo do projeto antes de enviar.</p></div>
+        <div class="step"><i>3</i><h3>Conversa no WhatsApp</h3><p>O briefing chega pronto ao especialista, sem você precisar repetir nada.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block final">
+    <div class="wrap">
+      <h2>O seu livro começa com uma <em>conversa.</em></h2>
+      <button class="btn" type="button" data-open>Começar agora →</button>
+    </div>
+  </section>
+</main>
+
+<footer>© LIBRIX ACADEMY · <a href="/" style="color:inherit">www.librixacademy.com</a></footer>
+
+<div class="brief" id="brief" role="dialog" aria-modal="true" aria-label="Briefing do seu livro">
+  <div class="top">
+    <span class="brand">LIBRIX <span>ACADEMY</span></span>
+    <span class="count" id="count"></span>
+    <button class="close" type="button" id="close" aria-label="Fechar briefing">✕</button>
+  </div>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="stage" id="stage"></div>
+</div>
+
+<script>
+const WA = "5532998491620";
+
+const covers = ["charlley","governese","diariodiarista","setorsegurador","comfort","littlecharlley-en","365questions","comunicacaopoderosa","feproposito","rosariomeditado","ovelhasqueridas","forcanafraqueza","recalculandoarota","perdaorestaura"];
+document.getElementById("covers").innerHTML = covers.concat(covers).map((c,i)=>`<img src="/covers/${c}.jpg" alt="${i<covers.length?"Capa de livro publicado":""}" loading="lazy">`).join("");
+
+const STEPS = [
+  {id:"ideia", type:"text", label:"Ideia", kicker:"A sua ideia", q:"Sobre o que é o seu livro?", hint:"Escreva do seu jeito. Duas ou três frases já ajudam muito.", ph:"A ideia central, para quem é, o que quer transmitir..."},
+  {id:"genero", type:"one", label:"Gênero", kicker:"O gênero", q:"Em que prateleira o seu livro estaria?", opts:["Autobiografia ou memórias","Desenvolvimento pessoal","Espiritualidade","Negócios e carreira","Romance ou ficção","Infantil","Poesia","Outro"]},
+  {id:"estagio", type:"one", label:"Estágio", kicker:"O momento", q:"Em que ponto está o seu manuscrito?", opts:["Tenho apenas a ideia","Estou escrevendo","O texto está pronto","Já publiquei e quero melhorar"]},
+  {id:"paginas", type:"one", label:"Tamanho", kicker:"O tamanho", q:"Quantas páginas imagina?", hint:"Uma estimativa serve.", opts:["Até 60 páginas","De 60 a 150","De 150 a 300","Mais de 300","Ainda não sei"]},
+  {id:"servicos", type:"many", label:"Serviços", kicker:"O que precisa", q:"Com o que podemos ajudar?", hint:"Escolha quantos quiser.", opts:["Edição completa","Revisão","Capa e diagramação","Tradução","Publicação na Amazon","Audiobook","Site do autor","Divulgação e marketing","Escrita (ghostwriting)","Registro e ISBN"]},
+  {id:"objetivo", type:"one", label:"Objetivo", kicker:"O propósito", q:"O que quer que este livro faça por você?", opts:["Dar autoridade na minha área","Gerar renda","Deixar um legado","Servir o meu ministério","Presentear alguém especial","Realizar um sonho"]},
+  {id:"prazo", type:"one", label:"Prazo", kicker:"O tempo", q:"Quando gostaria de ter o livro pronto?", opts:["O quanto antes","Em 1 a 3 meses","Em 3 a 6 meses","Sem pressa"]},
+  {id:"contato", type:"contact", label:"Contato", kicker:"Quase lá", q:"Para onde enviamos a resposta?", hint:"Usamos os seus dados só para falar sobre o seu projeto."}
+];
+
+const brief = document.getElementById("brief"), stage = document.getElementById("stage");
+const bar = document.getElementById("bar"), count = document.getElementById("count");
+let i = 0, data = {}, sending = null, lastFocus = null;
+
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function open_(){ lastFocus=document.activeElement; brief.classList.add("open"); document.body.classList.add("lock"); render(); }
+function close_(){ clearTimeout(sending); brief.classList.remove("open"); document.body.classList.remove("lock"); if(lastFocus) lastFocus.focus(); }
+function go(n){ i=n; render(); }
+
+function render(){
+  stage.scrollTop = 0;
+  if(i>=STEPS.length) return review();
+  const s = STEPS[i];
+  bar.style.width = (i/STEPS.length*100)+"%";
+  count.textContent = `${i+1} de ${STEPS.length}`;
+  let body = "";
+  if(s.type==="text") body = `<textarea id="in" maxlength="600" aria-label="${s.q}" placeholder="${s.ph}">${esc(data[s.id])}</textarea>`;
+  if(s.type==="one"||s.type==="many"){
+    const sel = [].concat(data[s.id]||[]);
+    body = `<div class="opts ${s.type==="many"?"multi":""}">${s.opts.map(o=>`<button type="button" class="opt" aria-pressed="${sel.includes(o)}" data-v="${o}"><span class="mk"></span>${o}</button>`).join("")}</div>`;
+  }
+  if(s.type==="contact") body = `<div class="stack">
+      <input class="field" id="nome" autocomplete="name" maxlength="120" placeholder="Seu nome" aria-label="Seu nome" value="${esc(data.nome)}">
+      <input class="field" id="zap" type="tel" autocomplete="tel" maxlength="40" placeholder="WhatsApp (com DDD ou indicativo)" aria-label="WhatsApp" value="${esc(data.zap)}">
+      <input class="field" id="email" type="email" autocomplete="email" maxlength="160" placeholder="Seu e-mail" aria-label="E-mail" value="${esc(data.email)}">
+      <label class="consent"><input type="checkbox" id="ok" ${data.ok?"checked":""}> Autorizo a LIBRIX ACADEMY a entrar em contato comigo sobre este projeto.</label>
+    </div>`;
+  stage.innerHTML = `<form class="screen" novalidate>
+    <p class="kicker">${s.kicker}</p><h2 class="q" style="text-align:left">${s.q}</h2>
+    <p class="hint">${s.hint||"Escolha uma opção."}</p>${body}
+    <p class="err" role="alert"></p>
+    <div class="nav">${i?'<button type="button" class="back">← Voltar</button>':'<span></span>'}<button class="btn" type="submit">${i===STEPS.length-1?"Rever o briefing":"Continuar →"}</button></div>
+  </form>`;
+
+  const form = stage.querySelector("form");
+  const back = form.querySelector(".back");
+  if(back) back.onclick = ()=>{ save(); go(i-1); };
+  form.onsubmit = e => { e.preventDefault(); save(); const m = invalid(); if(m){ form.querySelector(".err").textContent=m; return; } go(i+1); };
+  form.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    form.querySelector(".err").textContent="";
+    if(s.type==="many"){ b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")!=="true"); save(); return; }
+    form.querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-pressed", o===b));
+    save();
+  });
+  const first = form.querySelector("textarea,input");
+  if(first && matchMedia("(pointer:fine)").matches) first.focus();
+}
+
+function save(){
+  const s = STEPS[i]; if(!s) return;
+  if(s.type==="text") data[s.id] = stage.querySelector("#in").value.trim();
+  if(s.type==="one"||s.type==="many"){
+    const v = [...stage.querySelectorAll('.opt[aria-pressed="true"]')].map(b=>b.dataset.v);
+    data[s.id] = s.type==="one" ? v[0] : v;
+  }
+  if(s.type==="contact"){
+    ["nome","zap","email"].forEach(k=>data[k]=stage.querySelector("#"+k).value.trim());
+    data.ok = stage.querySelector("#ok").checked;
+  }
+}
+
+function invalid(){
+  const s = STEPS[i], v = data[s.id];
+  if(s.type==="text") return v && v.length>=10 ? "" : "Conte um pouco mais sobre a ideia (pelo menos 10 caracteres).";
+  if(s.type==="one") return v ? "" : "Escolha uma opção para continuar.";
+  if(s.type==="many") return v.length ? "" : "Escolha pelo menos um serviço.";
+  if(data.nome.length<2) return "Escreva o seu nome.";
+  if(data.zap.replace(/\D/g,"").length<8) return "Confira o número de WhatsApp.";
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) return "Confira o e-mail.";
+  return data.ok ? "" : "Marque a autorização de contato.";
+}
+
+function rows(){
+  return STEPS.filter(s=>s.type!=="contact").map(s=>[s.label, [].concat(data[s.id]).join(", ")])
+    .concat([["Nome",data.nome],["WhatsApp",data.zap],["E-mail",data.email]]);
+}
+const waLink = () => `https://wa.me/${WA}?text=` + encodeURIComponent(
+  "Olá, Librix Academy! Acabei de preencher o briefing do meu livro.\n\n" + rows().map(([k,v])=>`*${k}:* ${v}`).join("\n"));
+
+function review(){
+  bar.style.width = "100%"; count.textContent = "Revisão";
+  stage.innerHTML = `<div class="screen">
+    <p class="kicker">Seu briefing</p><h2 class="q" style="text-align:left">Confira o seu projeto, ${esc(data.nome.split(" ")[0])}.</h2>
+    <p class="hint">Se estiver tudo certo, ligamos você ao nosso especialista.</p>
+    <div class="sheet">${rows().map(([k,v])=>`<div class="row"><span>${k}</span><div>${esc(v)}</div></div>`).join("")}</div>
+    <div class="nav"><button type="button" class="back">← Ajustar</button><button type="button" class="btn" id="send">Conectar no WhatsApp →</button></div>
+  </div>`;
+  stage.querySelector(".back").onclick = ()=>go(STEPS.length-1);
+  stage.querySelector("#send").onclick = connect;
+}
+
+function connect(){
+  if(window.fbq) fbq("track","Lead");
+  const url = waLink();
+  count.textContent = "Conectando";
+  stage.innerHTML = `<div class="screen center" role="status">
+    <div class="pulse"></div>
+    <h2 class="q">Conectando você à Librix Academy…</h2>
+    <p class="hint">O WhatsApp vai abrir com o seu briefing já escrito. Basta tocar em enviar.</p>
+    <a class="btn wa" href="${url}" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+  </div>`;
+  sending = setTimeout(()=>{ location.href = url; }, 1800);
+}
+
+document.getElementById("start").onsubmit = e => {
+  e.preventDefault();
+  const v = document.getElementById("idea0").value.trim();
+  if(v) data.ideia = v;
+  i = v.length>=10 ? 1 : 0;
+  open_();
+};
+document.querySelector("[data-open]").onclick = ()=>{ i=0; open_(); };
+document.getElementById("close").onclick = ()=>{ save(); close_(); };
+addEventListener("keydown", e=>{ if(e.key==="Escape" && brief.classList.contains("open")){ save(); close_(); } });
+</script>
+<script async src="https://librix-tracker.vercel.app/t.js" data-site="librixacademy"></script>
+</body>
+</html>
