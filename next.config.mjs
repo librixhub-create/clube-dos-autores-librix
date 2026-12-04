@@ -3,7 +3,18 @@ const nextConfig = {
   poweredByHeader: false,
   // Página estática de captação (briefing) em /briefing
   async rewrites() {
-    return [{ source: '/briefing', destination: '/briefing/index.html' }]
+    return {
+      // briefing.librixacademy.com abre o briefing direto na raiz
+      beforeFiles: [
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'briefing.librixacademy.com' }],
+          destination: '/briefing/index.html',
+        },
+      ],
+      afterFiles: [{ source: '/briefing', destination: '/briefing/index.html' }],
+      fallback: [],
+    }
   },
   compress: true,
   images: {
