@@ -13,6 +13,7 @@
 <style>
 :root{--bg:#faf7f2;--card:#ffffff;--ink:#17130f;--muted:#6f675d;--line:#e9e2d7;--accent:#e24e1b;--accent-d:#c33f10;--soft:#fdeee6}
 *{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
 body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body.lock{overflow:hidden}
 button,input,textarea{font:inherit;color:inherit}
@@ -26,7 +27,7 @@ em{font-style:italic;color:var(--accent)}
 .btn:hover{background:var(--accent-d);transform:translateY(-2px)}
 
 /* ───── página ───── */
-.hero{position:relative;text-align:center;padding:32px 20px 80px}
+.hero{position:relative;overflow:hidden;text-align:center;padding:32px 20px 80px}
 .hero:before{content:"";position:absolute;left:50%;top:-340px;width:1100px;height:760px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,150,90,.2),transparent);pointer-events:none}
 .hero>*{position:relative}
 h1{font-size:clamp(2.9rem,7.6vw,5.9rem);line-height:1;letter-spacing:-.02em;max-width:900px;margin:68px auto 0}
