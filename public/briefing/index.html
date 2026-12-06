@@ -26,6 +26,14 @@ em{font-style:italic;color:var(--accent)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:17px 34px;font-weight:600;font-size:.98rem;background:var(--accent);color:#fff;text-decoration:none;box-shadow:0 14px 28px -14px rgba(226,78,27,.75);transition:transform .2s,background .2s}
 .btn:hover{background:var(--accent-d);transform:translateY(-2px)}
 
+/* ───── faixa de oferta ───── */
+.offer{position:sticky;top:0;z-index:40;display:flex;justify-content:center;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:9px 16px;background:var(--ink);color:#fff;font-size:.9rem;text-align:center;line-height:1.35}
+.offer b{font-weight:600}
+.offer span{color:#d6cdbf}
+.offer button{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:6px 16px;font-weight:600;font-size:.84rem;white-space:nowrap}
+.offer button:hover{background:var(--accent-d)}
+@media (max-width:700px){.offer{font-size:.82rem;padding:8px 12px;gap:6px 12px}.offer span{display:none}}
+
 /* ───── página ───── */
 .hero{position:relative;overflow:hidden;text-align:center;padding:32px 20px 80px}
 .hero:before{content:"";position:absolute;left:50%;top:-340px;width:1100px;height:760px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,150,90,.2),transparent);pointer-events:none}
@@ -158,6 +166,7 @@ fbq('track','PageView');
 </script>
 </head>
 <body>
+<div class="offer" role="region" aria-label="Oferta"><div><b>Preencha o briefing e receba o seu orçamento grátis</b> <span>· resposta em até 24h</span></div><button type="button" data-open>Preencher agora →</button></div>
 
 <main>
   <div class="hero">
