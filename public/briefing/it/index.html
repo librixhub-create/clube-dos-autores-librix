@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIBRIX ACADEMY — Racconta la tua idea e pubblica il tuo libro</title>
+<meta name="description" content="Racconta l’idea del tuo libro, crea il briefing in 2 minuti e parla direttamente su WhatsApp con LIBRIX ACADEMY.">
+<meta name="theme-color" content="#faf7f2">
+<link rel="canonical" href="https://www.librixacademy.com/briefing/it">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f2;--card:#ffffff;--ink:#17130f;--muted:#6f675d;--line:#e9e2d7;--accent:#e24e1b;--accent-d:#c33f10;--soft:#fdeee6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,.q{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+em{font-style:italic;color:var(--accent)}
+.brand{display:inline-flex;align-items:baseline;gap:8px;font-weight:700;font-size:1rem;letter-spacing:.14em}
+.brand span{font-weight:400;font-size:.72rem;letter-spacing:.24em;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:17px 34px;font-weight:600;font-size:.98rem;background:var(--accent);color:#fff;text-decoration:none;box-shadow:0 14px 28px -14px rgba(226,78,27,.75);transition:transform .2s,background .2s}
+.btn:hover{background:var(--accent-d);transform:translateY(-2px)}
+
+/* ───── faixa de oferta ───── */
+.offer{position:sticky;top:0;z-index:40;display:flex;justify-content:center;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:9px 16px;background:var(--ink);color:#fff;font-size:.9rem;text-align:center;line-height:1.35}
+.offer b{font-weight:600}
+.offer span{color:#d6cdbf}
+.offer button{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:6px 16px;font-weight:600;font-size:.84rem;white-space:nowrap}
+.offer button:hover{background:var(--accent-d)}
+@media (max-width:700px){.offer{font-size:.82rem;padding:8px 12px;gap:6px 12px}.offer span{display:none}}
+
+/* ───── página ───── */
+.hero{position:relative;overflow:hidden;text-align:center;padding:32px 20px 80px}
+.hero:before{content:"";position:absolute;left:50%;top:-340px;width:1100px;height:760px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,150,90,.2),transparent);pointer-events:none}
+.hero>*{position:relative}
+h1{font-size:clamp(2.9rem,7.6vw,5.9rem);line-height:1;letter-spacing:-.02em;max-width:900px;margin:68px auto 0}
+.sub{color:var(--muted);max-width:480px;margin:22px auto 40px;font-size:1.08rem}
+.idea{max-width:660px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:12px;text-align:left;box-shadow:0 40px 80px -48px rgba(60,35,15,.45);transition:border-color .2s,box-shadow .2s}
+.idea:focus-within{border-color:var(--accent);box-shadow:0 0 0 5px var(--soft),0 40px 80px -48px rgba(60,35,15,.45)}
+.idea label{display:block;font-weight:600;padding:16px 18px 2px}
+.idea textarea{display:block;width:100%;min-height:104px;border:0;outline:0;resize:none;background:none;padding:6px 18px 12px;font-size:1.08rem}
+.idea-f{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding:12px 4px 0 18px}
+.idea-f span{font-size:.82rem;color:var(--muted)}
+::placeholder{color:#a79e92}
+.label{text-align:center;font-size:.74rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding:0 20px}
+.books{padding:12px 0 56px}
+.marquee{margin-top:28px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.track{display:flex;width:max-content;padding:8px 0 40px;animation:run 55s linear infinite}
+.track:hover{animation-play-state:paused}
+.track img{width:176px;height:264px;object-fit:cover;border-radius:4px 10px 10px 4px;margin-right:24px;box-shadow:0 26px 34px -22px rgba(50,30,12,.6)}
+@keyframes run{to{transform:translateX(-50%)}}
+.voices{padding:72px 20px 88px;background:var(--card);border-top:1px solid var(--line);text-align:center}
+.voices h2{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.08;margin-top:12px}
+.videos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1040px;margin:44px auto 48px;text-align:left}
+.videos video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#e9e2d7}
+.videos figcaption{padding:12px 2px 0;line-height:1.4}
+.videos b{display:block;font-size:.92rem}
+.videos span{font-size:.8rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;font-size:.8rem;color:var(--muted)}
+footer a{color:inherit}
+
+/* ───── briefing ───── */
+.brief{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;grid-template-columns:320px minmax(0,1fr)}
+.brief.open{display:grid}
+.side{display:flex;flex-direction:column;gap:30px;padding:30px;background:var(--card);border-right:1px solid var(--line);overflow-y:auto}
+.side-t{font-size:.7rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.trail{list-style:none;margin-top:16px}
+.trail li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding-bottom:15px}
+.trail i{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:.72rem;color:var(--muted)}
+.trail b{display:block;font-weight:500;font-size:.9rem;color:var(--muted);line-height:26px}
+.trail small{display:block;font-size:.76rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trail .done i{background:var(--ink);border-color:var(--ink);color:#fff}
+.trail .done b{color:var(--ink)}
+.trail .now i{border-color:var(--accent);background:var(--accent);color:#fff;box-shadow:0 0 0 4px var(--soft)}
+.trail .now b{color:var(--ink);font-weight:600}
+.assure{margin-top:auto;list-style:none;display:grid;gap:8px;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
+.assure li:before{content:"✓";color:var(--accent);margin-right:10px}
+.main{display:flex;flex-direction:column;min-width:0;min-height:0}
+.top{display:flex;align-items:center;gap:16px;padding:20px 32px 16px}
+.top .brand{display:none}
+.count{font-size:.82rem;color:var(--muted);margin-left:auto}
+.close{background:var(--card);border:1px solid var(--line);border-radius:999px;width:38px;height:38px;flex:none}
+.bar{height:3px;background:var(--line);margin:0 32px;border-radius:3px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:3px;transition:width .5s ease}
+.stage{flex:1;overflow-y:auto;display:flex;padding:36px 32px 0}
+.screen{width:100%;max-width:700px;margin:auto;display:flex;flex-direction:column;animation:in .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+.kicker{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.q{font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.08;margin:12px 0;letter-spacing:-.01em;text-align:left}
+.q:focus{outline:none}
+.hint{color:var(--muted);margin-bottom:28px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:center;transition:border-color .2s,background .2s,transform .2s}
+.opt:hover{border-color:var(--accent);transform:translateY(-2px)}
+.opt b{display:block;font-weight:600;font-size:.95rem;line-height:1.35}
+.opt small{display:block;font-size:.8rem;color:var(--muted);line-height:1.4}
+.opt .mk{width:22px;height:22px;flex:none;order:2;margin-left:auto;border-radius:50%;border:1.5px solid #d3cabd;display:grid;place-items:center;font-size:.72rem}
+.multi .opt .mk{border-radius:7px}
+.opt[aria-pressed=true]{border-color:var(--accent);background:var(--soft)}
+.opt[aria-pressed=true] .mk{background:var(--accent);border-color:var(--accent);color:#fff}
+.opt[aria-pressed=true] .mk:after{content:"✓";font-weight:700}
+.screen textarea,.field{width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 16px;transition:border-color .2s,box-shadow .2s}
+.screen textarea{min-height:170px;resize:vertical;font-size:1.08rem;padding:20px}
+.screen textarea:focus,.field:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--soft)}
+.under{display:flex;justify-content:space-between;gap:12px;font-size:.78rem;color:var(--muted);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.82rem;color:var(--muted)}
+.chip:hover{color:var(--ink);border-color:var(--accent)}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fl{display:block;font-size:.82rem;color:var(--muted)}
+.fl .field{display:block;margin-top:6px;color:var(--ink);font-size:1rem}
+.fl.wide,.consent,.after{grid-column:1/-1}
+.consent{display:flex;gap:10px;font-size:.85rem;color:var(--muted);align-items:flex-start;cursor:pointer}
+.consent input{margin-top:3px;width:17px;height:17px;flex:none;accent-color:var(--accent)}
+.after{border-radius:14px;padding:14px 18px;font-size:.85rem;color:var(--muted);background:var(--soft)}
+.after b{color:var(--ink)}
+.err{color:#b3261e;font-size:.88rem;min-height:1.5em;margin-top:12px}
+.nav{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px;padding:16px 0 28px;background:linear-gradient(transparent,var(--bg) 30%)}
+.nav .btn{min-width:210px}
+.back{background:none;border:0;color:var(--muted);padding:10px 0}
+.sheet{border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden;text-align:left}
+.sheet-h{display:flex;justify-content:space-between;gap:12px;padding:16px 22px;background:var(--ink);color:#fff;font-family:'Instrument Serif',Georgia,serif;font-size:1.2rem}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:12px 22px;border-bottom:1px solid var(--line);font-size:.92rem}
+.row:last-child{border:0}
+.row>span{color:var(--muted);font-size:.82rem}
+.row>div{white-space:pre-wrap;overflow-wrap:anywhere}
+.edit{background:none;border:0;color:var(--accent);font-size:.8rem;text-decoration:underline;text-underline-offset:3px}
+.center{text-align:center;align-items:center}
+.center .q{text-align:center}
+.pulse{width:70px;height:70px;margin:0 auto 26px;border-radius:50%;background:var(--accent);animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(226,78,27,.45)}70%{box-shadow:0 0 0 24px rgba(226,78,27,0)}100%{box-shadow:0 0 0 0 rgba(226,78,27,0)}}
+.btn.wa{background:#16864a;box-shadow:0 14px 28px -14px rgba(22,134,74,.8)}
+
+@media (max-width:900px){
+  .brief.open{display:flex;flex-direction:column}
+  .side{display:none}
+  .main{flex:1}
+  .top{padding:14px 18px 12px}
+  .top .brand{display:inline-flex}
+  .bar{margin:0;border-radius:0}
+  .stage{padding:24px 18px 0}
+  .videos{grid-template-columns:1fr 1fr;gap:12px}
+}
+@media (max-width:700px){
+  h1{margin-top:44px}
+  .hero{padding-bottom:56px}
+  .opts,.stack{grid-template-columns:1fr}
+  .idea-f{flex-direction:column-reverse;padding:12px 0 0}
+  .idea-f .btn{width:100%}
+  .track img{width:132px;height:198px;margin-right:16px}
+  .row{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+  .row>span{grid-column:1/-1}
+  .nav .btn{min-width:0;flex:1;max-width:260px;padding:15px 20px}
+}
+@media (prefers-reduced-motion:reduce){.pulse,.screen{animation:none}.track{animation:none}.marquee{overflow-x:auto}}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','854543982936212');
+fbq('track','PageView');
+</script>
+</head>
+<body>
+<div class="offer" role="region" aria-label="Offerta"><div><b>Compila il briefing e ricevi il tuo preventivo gratuito</b> <span>· risposta entro 24h</span></div><button type="button" data-open>Compila ora →</button></div>
+
+<main>
+  <div class="hero">
+    <span class="brand">LIBRIX <span>ACADEMY</span></span>
+    <h1>Dalla tua idea al libro <em>pubblicato nel mondo.</em></h1>
+    <p class="sub">Racconta cosa vuoi scrivere e parla direttamente con un esperto su WhatsApp.</p>
+    <form class="idea" id="start">
+      <label for="idea0">Qual è l’idea del tuo libro?</label>
+      <textarea id="idea0" maxlength="600" placeholder="Es.: voglio raccontare la mia storia di rinascita..."></textarea>
+      <div class="idea-f"><span>Gratis · 2 minuti · Senza impegno</span><button class="btn" type="submit">Inizia il mio briefing →</button></div>
+    </form>
+  </div>
+
+  <section class="books">
+    <p class="label">Oltre 127 libri pubblicati</p>
+    <div class="marquee"><div class="track" id="covers"></div></div>
+  </section>
+
+  <section class="voices">
+    <p class="label">Testimonianze</p>
+    <h2>Chi ha pubblicato, <em>racconta.</em></h2>
+    <div class="videos">
+      <figure><video src="/depoimentos/luciane-medina.mp4" poster="/depoimentos/luciane-medina.jpg" controls playsinline preload="none" aria-label="Testimonianza di Luciane Medina"></video><figcaption><b>Luciane Medina</b><span>Autrice · Nuova Zelanda</span></figcaption></figure>
+      <figure><video src="/depoimentos/joao-simao.mp4" poster="/depoimentos/joao-simao.jpg" controls playsinline preload="none" aria-label="Testimonianza di João Simão"></video><figcaption><b>João Simão</b><span>Autore · brasiliano in Portogallo</span></figcaption></figure>
+      <figure><video src="/depoimentos/edjane-farias.mp4" poster="/depoimentos/edjane-farias.jpg" controls playsinline preload="none" aria-label="Testimonianza di Edjane Farias"></video><figcaption><b>Edjane Farias</b><span>Autrice di Minhas ovelhas queridas</span></figcaption></figure>
+      <figure><video src="/depoimentos/graciela.mp4" poster="/depoimentos/graciela.jpg" controls playsinline preload="none" aria-label="Testimonianza di Graciela"></video><figcaption><b>Graciela</b><span>Autrice di O Código da Pele Negra</span></figcaption></figure>
+    </div>
+    <button class="btn" type="button" data-open>Inizia il mio briefing →</button>
+  </section>
+</main>
+
+<footer>© LIBRIX ACADEMY · <a href="https://www.librixacademy.com">www.librixacademy.com</a></footer>
+
+<div class="brief" id="brief" role="dialog" aria-modal="true" aria-label="Briefing del tuo libro">
+  <aside class="side">
+    <span class="brand">LIBRIX <span>ACADEMY</span></span>
+    <div><p class="side-t">Il tuo briefing editoriale</p><ol class="trail" id="trail"></ol></div>
+    <ul class="assure"><li>Preventivo gratuito, senza impegno</li><li>Risposta entro 24h</li><li>I diritti d’autore sono al 100% tuoi</li></ul>
+  </aside>
+  <div class="main">
+    <div class="top">
+      <span class="brand">LIBRIX <span>ACADEMY</span></span>
+      <span class="count" id="count"></span>
+      <button class="close" type="button" id="close" aria-label="Chiudi briefing">✕</button>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="stage" id="stage"></div>
+  </div>
+</div>
+
+<script>
+const WA = "5532998491620";
+
+const covers = ["charlley","governese","diariodiarista","setorsegurador","comfort","littlecharlley-en","365questions","comunicacaopoderosa","feproposito","rosariomeditado","ovelhasqueridas","forcanafraqueza","recalculandoarota","perdaorestaura"];
+document.getElementById("covers").innerHTML = covers.concat(covers).map((c,i)=>`<img src="/covers/${c}.jpg" alt="${i<covers.length?"Copertina di libro pubblicato":""}" loading="lazy">`).join("");
+
+const STEPS = [
+  {id:"ideia", type:"text", label:"Idea", kicker:"La tua idea", q:"Di cosa parla il tuo libro?", hint:"Scrivi a modo tuo. Due o tre frasi aiutano già molto.", ph:"L’idea centrale, per chi è, cosa vuoi trasmettere...",
+    chips:["La storia della mia vita parla di ","Voglio insegnare ciò che ho imparato su ","Una testimonianza di fede su ","Una storia di fantasia in cui "]},
+  {id:"genero", type:"one", label:"Genere", kicker:"Il genere", q:"Su quale scaffale starebbe il tuo libro?", opts:[["Autobiografia o memorie","Il tuo percorso"],["Crescita personale","Cambiare vite"],["Spiritualità","Fede e scopo"],["Business e carriera","Autorevolezza professionale"],["Romanzo o narrativa","Storie che catturano"],["Per bambini","Per piccoli lettori"],["Poesia","In versi"],["Altro","Raccontacelo in chat"]]},
+  {id:"estagio", type:"one", label:"Fase", kicker:"Il momento", q:"A che punto è il tuo manoscritto?", opts:[["Ho solo l’idea","Non ho ancora iniziato a scrivere"],["Sto scrivendo","Alcuni capitoli sono pronti"],["Il testo è pronto","Manca prepararlo e pubblicarlo"],["Ho già pubblicato e voglio migliorare","Nuova edizione o rilancio"]]},
+  {id:"paginas", type:"one", label:"Lunghezza", kicker:"La lunghezza", q:"Quante pagine immagini?", hint:"Basta una stima.", opts:[["Fino a 60 pagine","Libro breve"],["Da 60 a 150","Lettura media"],["Da 150 a 300","Libro completo"],["Oltre 300","Opera estesa"],["Non lo so ancora","Ti aiutiamo a definirlo"]]},
+  {id:"servicos", type:"many", label:"Servizi", kicker:"Cosa ti serve", q:"Come possiamo aiutarti?", hint:"Seleziona tutti quelli che vuoi. Potrai modificarli dopo, in chat.", opts:[["Editing completo","Tutto il libro curato"],["Correzione di bozze","Ortografia e grammatica"],["Copertina e impaginazione","Veste professionale"],["Traduzione","In altre lingue"],["Pubblicazione su Amazon","Kindle e cartaceo"],["Audiolibro","Il libro narrato"],["Sito dell’autore","La tua pagina personale"],["Promozione e marketing","Per far conoscere il libro"],["Scrittura (ghostwriting)","Scriviamo con te"],["Registrazione e ISBN","Supporto nella registrazione"]]},
+  {id:"objetivo", type:"one", label:"Obiettivo", kicker:"Lo scopo", q:"Cosa vuoi che questo libro faccia per te?", opts:[["Darmi autorevolezza nel mio campo","Diventare un riferimento"],["Generare reddito","Vendere il libro"],["Lasciare un’eredità","Qualcosa che resti"],["Servire il mio ministero","Raggiungere le persone"],["Regalarlo a una persona speciale","Un omaggio"],["Realizzare un sogno","È arrivato il momento"]]},
+  {id:"prazo", type:"one", label:"Tempi", kicker:"I tempi", q:"Quando vorresti avere il libro pronto?", opts:[["Il prima possibile","Voglio iniziare subito"],["Tra 1 e 3 mesi","Breve termine"],["Tra 3 e 6 mesi","Con calma"],["Senza fretta","Sto pianificando"]]},
+  {id:"contato", type:"contact", label:"Contatto", kicker:"Ultimo passo", q:"Dove ti inviamo la risposta?", hint:"Usiamo i tuoi dati solo per parlare del tuo progetto."}
+];
+
+const brief = document.getElementById("brief"), stage = document.getElementById("stage");
+const bar = document.getElementById("bar"), count = document.getElementById("count"), trail = document.getElementById("trail");
+const KEY = "librix-briefing-it";
+let i = 0, data = {}, sending = null, advancing = null, lastFocus = null, editing = false;
+// Guarda só as respostas sobre o livro (nunca os dados de contato) para quem volta depois.
+try { data = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) {}
+function persist(){
+  const keep = {}; STEPS.forEach(s=>{ if(s.type!=="contact" && data[s.id]) keep[s.id]=data[s.id]; });
+  try { localStorage.setItem(KEY, JSON.stringify(keep)); } catch(e) {}
+}
+
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const first = () => (data.nome||"").split(" ")[0];
+
+function open_(){ lastFocus=document.activeElement; brief.classList.add("open"); document.body.classList.add("lock"); render(); }
+function close_(){ clearTimeout(sending); clearTimeout(advancing); brief.classList.remove("open"); document.body.classList.remove("lock"); if(lastFocus) lastFocus.focus(); }
+function go(n){ clearTimeout(advancing); i=n; render(); }
+
+function paintTrail(){
+  trail.innerHTML = STEPS.map((s,n)=>{
+    const done = n<i, cls = n===i ? "now" : done ? "done" : "";
+    const v = done && s.type!=="contact" ? [].concat(data[s.id]||[]).join(", ") : "";
+    return `<li class="${cls}"><i>${done?"✓":n+1}</i><div><b>${s.label}</b>${v?`<small>${esc(v)}</small>`:""}</div></li>`;
+  }).join("");
+}
+
+function render(){
+  stage.scrollTop = 0;
+  paintTrail();
+  if(i>=STEPS.length) return review();
+  const s = STEPS[i], left = STEPS.length-i-1;
+  bar.style.width = Math.max(6, i/STEPS.length*100)+"%";
+  count.textContent = left ? `Passo ${i+1} di ${STEPS.length}` : "Ultimo passo";
+  let body = "";
+  if(s.type==="text") body = `<textarea id="in" maxlength="600" aria-label="${s.q}" placeholder="${s.ph}">${esc(data[s.id])}</textarea>
+    <div class="under"><span>Non deve essere perfetto.</span><span id="len"></span></div>
+    <div class="chips">${s.chips.map(c=>`<button type="button" class="chip" data-c="${c}">${c.trim()}…</button>`).join("")}</div>`;
+  if(s.type==="one"||s.type==="many"){
+    const sel = [].concat(data[s.id]||[]);
+    body = `<div class="opts ${s.type==="many"?"multi":""}">${s.opts.map(([o,d])=>`<button type="button" class="opt" aria-pressed="${sel.includes(o)}" data-v="${o}"><span class="mk"></span><span><b>${o}</b><small>${d}</small></span></button>`).join("")}</div>`;
+  }
+  if(s.type==="contact") body = `<div class="stack">
+      <label class="fl wide">Il tuo nome<input class="field" id="nome" autocomplete="name" maxlength="120" placeholder="Come preferisci essere chiamato" value="${esc(data.nome)}"></label>
+      <label class="fl">WhatsApp<input class="field" id="zap" type="tel" autocomplete="tel" maxlength="40" placeholder="Con prefisso internazionale" value="${esc(data.zap)}"></label>
+      <label class="fl">Email<input class="field" id="email" type="email" autocomplete="email" maxlength="160" placeholder="tu@email.com" value="${esc(data.email)}"></label>
+      <label class="consent"><input type="checkbox" id="ok" ${data.ok?"checked":""}> Autorizzo LIBRIX ACADEMY a contattarmi per questo progetto.</label>
+      <p class="after"><b>Cosa succede dopo:</b> controlli il riepilogo e lo invii su WhatsApp. Il nostro team risponde con consigli e preventivo.</p>
+    </div>`;
+  const hint = s.hint || "Tocca un’opzione per continuare.";
+  stage.innerHTML = `<form class="screen" novalidate>
+    <p class="kicker">${s.kicker}</p><h2 class="q" tabindex="-1">${s.q}</h2>
+    <p class="hint">${hint}</p>${body}
+    <p class="err" role="alert"></p>
+    <div class="nav">${i?'<button type="button" class="back">← Indietro</button>':'<span></span>'}<button class="btn" type="submit">${i===STEPS.length-1||editing?"Vedi il riepilogo →":"Continua →"}</button></div>
+  </form>`;
+
+  const form = stage.querySelector("form"), err = form.querySelector(".err");
+  const back = form.querySelector(".back");
+  if(back) back.onclick = ()=>{ save(); editing=false; go(i-1); };
+  form.onsubmit = e => {
+    e.preventDefault(); clearTimeout(advancing); save();
+    const m = invalid(); if(m){ err.textContent=m; return; }
+    const next = editing ? STEPS.length : i+1; editing = false; go(next);
+  };
+  form.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    err.textContent="";
+    if(s.type==="many"){ b.setAttribute("aria-pressed", b.getAttribute("aria-pressed")!=="true"); save(); return; }
+    form.querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-pressed", o===b));
+    save();
+    clearTimeout(advancing);
+    advancing = setTimeout(()=>form.requestSubmit(), 320);
+  });
+  const area = form.querySelector("textarea");
+  if(area){
+    const len = ()=>{ form.querySelector("#len").textContent = area.value.length+"/600"; };
+    len(); area.oninput = ()=>{ err.textContent=""; len(); };
+    form.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{
+      area.value = (area.value.trim() ? area.value.trim()+" " : "") + c.dataset.c; len(); area.focus();
+    });
+  }
+  const field = form.querySelector("textarea,.field");
+  if(field && matchMedia("(pointer:fine)").matches) field.focus();
+  else form.querySelector(".q").focus({preventScroll:true});
+}
+
+function save(){
+  const s = STEPS[i]; if(!s) return;
+  if(s.type==="text") data[s.id] = stage.querySelector("#in").value.trim();
+  if(s.type==="one"||s.type==="many"){
+    const v = [...stage.querySelectorAll('.opt[aria-pressed="true"]')].map(b=>b.dataset.v);
+    data[s.id] = s.type==="one" ? v[0] : v;
+  }
+  if(s.type==="contact"){
+    ["nome","zap","email"].forEach(k=>data[k]=stage.querySelector("#"+k).value.trim());
+    data.ok = stage.querySelector("#ok").checked;
+  }
+  persist();
+}
+
+function invalid(){
+  const s = STEPS[i], v = data[s.id];
+  if(s.type==="text") return v && v.length>=10 ? "" : "Raccontaci qualcosa in più sull’idea (almeno 10 caratteri).";
+  if(s.type==="one") return v ? "" : "Scegli un’opzione per continuare.";
+  if(s.type==="many") return v.length ? "" : "Scegli almeno un servizio.";
+  if(data.nome.length<2) return "Scrivi il tuo nome.";
+  if(data.zap.replace(/\D/g,"").length<8) return "Controlla il numero WhatsApp.";
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) return "Controlla l’email.";
+  return data.ok ? "" : "Spunta l’autorizzazione al contatto.";
+}
+
+// Primeira etapa ainda sem resposta (respostas salvas podem estar incompletas).
+function missing(){
+  return STEPS.findIndex(s=>s.type==="contact" ? !(data.nome && data.ok) : ![].concat(data[s.id]||[]).join(""));
+}
+
+function rows(){
+  return STEPS.filter(s=>s.type!=="contact").map(s=>[s.label, [].concat(data[s.id]||[]).join(", ")])
+    .concat([["Nome",data.nome],["WhatsApp",data.zap],["Email",data.email]]);
+}
+const waLink = () => `https://wa.me/${WA}?text=` + encodeURIComponent(
+  "Ciao, Librix Academy! Ho appena compilato il briefing del mio libro. (pagina in italiano)\n\n" + rows().map(([k,v])=>`*${k}:* ${v}`).join("\n"));
+
+function review(){
+  const gap = missing(); if(gap>=0){ i=gap; return render(); }
+  bar.style.width = "100%"; count.textContent = "Pronto da inviare";
+  stage.innerHTML = `<div class="screen">
+    <p class="kicker">Briefing completato</p><h2 class="q" tabindex="-1">${esc(first())}, il tuo progetto è pronto.</h2>
+    <p class="hint">Controlla il riepilogo e invialo. La conversazione parte con tutto già spiegato.</p>
+    <div class="sheet"><div class="sheet-h"><span>Scheda del progetto</span><span>LIBRIX ACADEMY</span></div>
+      ${rows().map(([k,v],n)=>`<div class="row"><span>${k}</span><div>${esc(v)}</div><button type="button" class="edit" data-n="${Math.min(n,STEPS.length-1)}" aria-label="Modifica ${k}">modifica</button></div>`).join("")}
+    </div>
+    <div class="nav"><button type="button" class="back">← Indietro</button><button type="button" class="btn wa" id="send">Invia su WhatsApp →</button></div>
+  </div>`;
+  stage.querySelector(".back").onclick = ()=>go(STEPS.length-1);
+  stage.querySelectorAll(".edit").forEach(b=>b.onclick=()=>{ editing=true; go(Number(b.dataset.n)); });
+  stage.querySelector("#send").onclick = connect;
+}
+
+function connect(){
+  if(window.fbq) fbq("track","Lead");
+  const url = waLink();
+  try { localStorage.removeItem(KEY); } catch(e) {}
+  count.textContent = "Connessione";
+  stage.innerHTML = `<div class="screen center" role="status">
+    <div class="pulse"></div>
+    <h2 class="q">Ti stiamo collegando a Librix Academy…</h2>
+    <p class="hint">WhatsApp si aprirà con il tuo briefing già scritto. <strong>Tocca invia</strong> per concludere.</p>
+    <a class="btn wa" href="${url}" target="_blank" rel="noopener">Apri WhatsApp</a>
+  </div>`;
+  sending = setTimeout(()=>{ location.href = url; }, 1800);
+}
+
+document.getElementById("start").onsubmit = e => {
+  e.preventDefault();
+  const v = document.getElementById("idea0").value.trim();
+  if(v){ data.ideia = v; persist(); }
+  editing = false;
+  i = (data.ideia||"").length>=10 ? 1 : 0;
+  open_();
+};
+document.querySelectorAll("[data-open]").forEach(b=>b.onclick = ()=>{ const g=missing(); i=g<0?STEPS.length:g; editing=false; open_(); });
+document.querySelectorAll("[data-idea]").forEach(c=>c.onclick=()=>{
+  const t=document.getElementById("idea0");
+  t.value=(t.value.trim()?t.value.trim()+" ":"")+c.dataset.idea; t.focus();
+});
+// Um vídeo por vez.
+const videos=[...document.querySelectorAll("video")];
+videos.forEach(v=>v.onplay=()=>videos.forEach(o=>o!==v&&o.pause()));
+document.getElementById("close").onclick = ()=>{ save(); close_(); };
+addEventListener("keydown", e=>{ if(e.key==="Escape" && brief.classList.contains("open")){ save(); close_(); } });
+</script>
+<script async src="https://librix-tracker.vercel.app/t.js" data-site="librixacademy"></script>
+</body>
+</html>

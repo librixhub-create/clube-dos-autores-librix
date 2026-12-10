@@ -11,8 +11,19 @@ const nextConfig = {
           has: [{ type: 'host', value: 'briefing.librixacademy.com' }],
           destination: '/briefing/index.html',
         },
+        ...['en', 'es', 'it'].map((l) => ({
+          source: `/${l}`,
+          has: [{ type: 'host', value: 'briefing.librixacademy.com' }],
+          destination: `/briefing/${l}/index.html`,
+        })),
       ],
-      afterFiles: [{ source: '/briefing', destination: '/briefing/index.html' }],
+      // Versões em inglês, espanhol e italiano: /briefing/en, /briefing/es, /briefing/it
+      afterFiles: [
+        { source: '/briefing', destination: '/briefing/index.html' },
+        { source: '/briefing/en', destination: '/briefing/en/index.html' },
+        { source: '/briefing/es', destination: '/briefing/es/index.html' },
+        { source: '/briefing/it', destination: '/briefing/it/index.html' },
+      ],
       fallback: [],
     }
   },
