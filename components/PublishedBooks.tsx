@@ -142,43 +142,46 @@ export default function PublishedBooks() {
             hoje, de verdade, na Amazon.
           </p>
         </header>
+      </div>
 
-        <ul
-          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5"
-          role="list"
-        >
-          {PUBLISHED_BOOKS.map((book) => (
-            <li key={book.url}>
-              <a
-                href={book.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex flex-col h-full rounded-sm overflow-hidden border border-gold/15 bg-ink hover:border-gold/40 transition-colors duration-200"
-              >
-                <div className="relative w-full aspect-[2/3] bg-ink-mid">
-                  <Image
-                    src={book.cover}
-                    alt={`Capa do livro ${book.title}`}
-                    fill
-                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="flex flex-col flex-1 px-4 py-3.5">
-                  <span className="font-serif text-paper text-sm font-semibold leading-snug mb-1.5">
-                    {book.title}
-                  </span>
-                  <span className="font-mono text-gold/60 text-[10px] tracking-widest uppercase mb-2">
-                    {book.genre}
-                  </span>
-                  <span className="mt-auto font-sans text-gold text-xs font-semibold group-hover:text-gold-light transition-colors duration-200">
-                    Ver na Amazon
-                    <span className="font-mono ml-1" aria-hidden="true">↗</span>
-                  </span>
-                </div>
-              </a>
-            </li>
-          ))}
+      <div className="books-marquee mt-2">
+        <ul className="books-track" role="list">
+          {[...PUBLISHED_BOOKS, ...PUBLISHED_BOOKS].map((book, n) => {
+            const copy = n >= PUBLISHED_BOOKS.length
+            return (
+              <li key={n} className="books-item" aria-hidden={copy || undefined}>
+                <a
+                  href={book.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabIndex={copy ? -1 : undefined}
+                  className="group flex flex-col h-full rounded-sm overflow-hidden border border-gold/15 bg-ink hover:border-gold/40 transition-colors duration-200"
+                >
+                  <div className="relative w-full aspect-[2/3] bg-ink-mid">
+                    <Image
+                      src={book.cover}
+                      alt={copy ? '' : `Capa do livro ${book.title}`}
+                      fill
+                      sizes="220px"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="flex flex-col flex-1 px-4 py-3.5">
+                    <span className="font-serif text-paper text-sm font-semibold leading-snug mb-1.5 line-clamp-2">
+                      {book.title}
+                    </span>
+                    <span className="font-mono text-gold/60 text-[10px] tracking-widest uppercase mb-2">
+                      {book.genre}
+                    </span>
+                    <span className="mt-auto font-sans text-gold text-xs font-semibold group-hover:text-gold-light transition-colors duration-200">
+                      Ver na Amazon
+                      <span className="font-mono ml-1" aria-hidden="true">↗</span>
+                    </span>
+                  </div>
+                </a>
+              </li>
+            )
+          })}
         </ul>
       </div>
     </section>

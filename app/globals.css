@@ -57,3 +57,12 @@ html { scroll-padding-top: 36px; }
 @keyframes bfScroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .bf-track { animation: none; } }
 .bf-item b { font-weight: 800; color: #FF9900; }
+
+/* Livros publicados: rolagem automática */
+.books-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.books-track{display:flex;width:max-content;gap:20px;padding:4px 10px 8px;list-style:none;animation:booksRun 70s linear infinite}
+.books-track:hover{animation-play-state:paused}
+.books-item{width:200px;flex:none}
+@keyframes booksRun{to{transform:translateX(calc(-50% - 10px))}}
+@media (max-width:640px){.books-item{width:158px}}
+@media (prefers-reduced-motion:reduce){.books-track{animation:none}.books-marquee{overflow-x:auto}}
