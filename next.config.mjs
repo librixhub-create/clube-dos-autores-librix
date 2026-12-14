@@ -6,6 +6,12 @@ const nextConfig = {
     return {
       // briefing.librixacademy.com abre o briefing direto na raiz
       beforeFiles: [
+        // traducao.librixacademy.com abre a página de tradução
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'traducao.librixacademy.com' }],
+          destination: '/traducao/index.html',
+        },
         {
           source: '/',
           has: [{ type: 'host', value: 'briefing.librixacademy.com' }],
@@ -19,6 +25,7 @@ const nextConfig = {
       ],
       // Versões em inglês, espanhol e italiano: /briefing/en, /briefing/es, /briefing/it
       afterFiles: [
+        { source: '/traducao', destination: '/traducao/index.html' },
         { source: '/briefing', destination: '/briefing/index.html' },
         { source: '/briefing/en', destination: '/briefing/en/index.html' },
         { source: '/briefing/es', destination: '/briefing/es/index.html' },
