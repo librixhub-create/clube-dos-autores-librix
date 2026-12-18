@@ -6,6 +6,12 @@ const nextConfig = {
     return {
       // briefing.librixacademy.com abre o briefing direto na raiz
       beforeFiles: [
+        // sites.librixacademy.com abre o briefing de sites
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'sites.librixacademy.com' }],
+          destination: '/sites/index.html',
+        },
         // traducao.librixacademy.com abre a página de tradução
         {
           source: '/',
@@ -25,6 +31,7 @@ const nextConfig = {
       ],
       // Versões em inglês, espanhol e italiano: /briefing/en, /briefing/es, /briefing/it
       afterFiles: [
+        { source: '/sites', destination: '/sites/index.html' },
         { source: '/traducao', destination: '/traducao/index.html' },
         { source: '/briefing', destination: '/briefing/index.html' },
         { source: '/briefing/en', destination: '/briefing/en/index.html' },
