@@ -6,6 +6,12 @@ const nextConfig = {
     return {
       // briefing.librixacademy.com abre o briefing direto na raiz
       beforeFiles: [
+        // briefing2.librixacademy.com: mesmo briefing, com outro número de WhatsApp
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'briefing2.librixacademy.com' }],
+          destination: '/briefing2/index.html',
+        },
         // sites.librixacademy.com abre o briefing de sites
         {
           source: '/',
@@ -31,6 +37,7 @@ const nextConfig = {
       ],
       // Versões em inglês, espanhol e italiano: /briefing/en, /briefing/es, /briefing/it
       afterFiles: [
+        { source: '/briefing2', destination: '/briefing2/index.html' },
         { source: '/sites', destination: '/sites/index.html' },
         { source: '/traducao', destination: '/traducao/index.html' },
         { source: '/briefing', destination: '/briefing/index.html' },
