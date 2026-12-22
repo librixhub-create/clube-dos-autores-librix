@@ -116,6 +116,24 @@ const PUBLISHED_BOOKS: PublishedBook[] = [
     url: 'https://www.amazon.com/dp/B0HS6BM2YB',
     cover: '/covers/angoladanca.jpg',
   },
+  {
+    title: 'A Andorinha que Aprendeu a Voar no Chão',
+    genre: 'Romance',
+    url: 'https://www.amazon.com.br/dp/B0HRBW1MF5',
+    cover: '/covers/andorinha.jpg',
+  },
+  {
+    title: 'Casamos… E Agora? Aprender a amar, escolher bem e construir um casamento que dura',
+    genre: 'Relacionamentos',
+    url: 'https://www.amazon.com/dp/B0HW4QMWYL',
+    cover: '/covers/casamos.jpg',
+  },
+  {
+    title: 'Humanização das Penas: Direito, Dignidade e Ressocialização',
+    genre: 'Direito',
+    url: 'https://www.amazon.com/dp/B0HWKMJ54X',
+    cover: '/covers/humanizacaopenas.jpg',
+  },
 ]
 
 export default function PublishedBooks() {
