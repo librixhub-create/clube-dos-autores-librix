@@ -69,6 +69,14 @@ h1{font-size:clamp(2.9rem,7.6vw,5.9rem);line-height:1;letter-spacing:-.02em;max-
 footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;font-size:.8rem;color:var(--muted)}
 footer a{color:inherit}
 
+.pedro{display:inline-flex;align-items:center;gap:10px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 16px 5px 5px;margin:0 auto 26px;box-shadow:0 14px 30px -22px rgba(60,35,15,.5)}
+.pedro img,.pedro-c img{border-radius:50%;object-fit:cover;display:block;border:2px solid var(--accent)}
+.pedro img{width:38px;height:38px}
+.pedro b{display:block;font-size:.84rem;font-weight:600;line-height:1.2}
+.pedro small{display:block;font-size:.72rem;color:var(--muted);line-height:1.2}
+.pedro-c{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;font-size:.88rem;color:var(--muted)}
+.pedro-c img{width:40px;height:40px}
+.pedro-c b{color:var(--ink)}
 /* ───── briefing ───── */
 .brief{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;grid-template-columns:320px minmax(0,1fr)}
 .brief.open{display:grid}
@@ -179,6 +187,7 @@ fbq('track','PageView');
     <span class="brand">LIBRIX <span>ACADEMY</span></span>
     <h1>Da sua ideia ao livro <em>publicado no mundo.</em></h1>
     <p class="sub">Conte o que quer escrever e fale direto com um especialista no WhatsApp.</p>
+    <div class="pedro"><img src="/briefing/josevictor.jpg" alt="José Victor, suporte de atendimento" width="38" height="38"><span><b>José Victor</b><small>Suporte de atendimento · vai cuidar do seu projeto</small></span></div>
     <form class="idea" id="start">
       <label for="idea0">Qual é a ideia do seu livro?</label>
       <textarea id="idea0" maxlength="600" placeholder="Ex.: quero contar a minha história de superação..."></textarea>
@@ -388,6 +397,7 @@ function connect(){
     <div class="pulse"></div>
     <h2 class="q">Conectando você à Librix Academy…</h2>
     <p class="hint">O WhatsApp vai abrir com o seu briefing já escrito. <strong>Toque em enviar</strong> para concluir.</p>
+    <div class="pedro-c"><img src="/briefing/josevictor.jpg" alt="" width="40" height="40"><span>Quem vai te atender: <b>José Victor</b> · Suporte de atendimento</span></div>
     <a class="btn wa" href="${url}" target="_blank" rel="noopener">Abrir o WhatsApp</a>
   </div>`;
   sending = setTimeout(()=>{ location.href = url; }, 1800);
